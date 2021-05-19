@@ -1,0 +1,1 @@
+### Contenidos de R para la unidad de enseñanza aprendizaje Producción Primaria, de la Lic. en Biología de la Universidad Autónoma Metropolitana unidad Xochimilco, Ciudad de México, MEXICO. https://www.xoc.uam.mx/
